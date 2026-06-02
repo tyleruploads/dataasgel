@@ -1,0 +1,19 @@
+# Python
+venv/
+.venv/
+env/
+
+# Ignore Python Cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Remove every .txt file in src/ except prompt.txt
+src/*.txt
+!src/prompt.txt
+
+# Remove everything in models and make sure .gitkeep is there
+models/*
+!models/.gitkeep
+
